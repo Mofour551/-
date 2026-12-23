@@ -1,0 +1,14 @@
+{
+  "name": "men-eldemagh-online",
+  "version": "2.0.0",
+  "description": "مين الدماغ — لعبة أسئلة ومسابقات مستوحاة من فزلكة، أونلاين ومحلي",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
